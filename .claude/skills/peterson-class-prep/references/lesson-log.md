@@ -1346,7 +1346,8 @@ rains, I'll stay home* / *If I won the lottery, I'd stop working.*
 ---
 
 ## Lesson 15 — If I Won the Lottery
-`lesson_plan_15.html` · 1 December 2026 (a Tuesday — built the same day)
+`lesson_plan_15.html` · 3 December 2026 (a Thursday — built for 1 December; he
+canceled that day, so the class moved)
 
 Stages: Warm-up → The If Toolkit → What Would You Do? → Wrap-up
 

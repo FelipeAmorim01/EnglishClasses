@@ -120,7 +120,7 @@ window.LESSONS_BY_STUDENT.Peterson = [
   {
     file: "lesson_plan_15.html",
     title: "If I Won the Lottery",
-    date: "1 December 2026",
+    date: "3 December 2026",
     desc: "Real and imaginary if: a quick review of last class, unless, as long as and in case, If I had … I'd …, I wish I had more time, and I wish vs. I hope.",
   },
 ];
