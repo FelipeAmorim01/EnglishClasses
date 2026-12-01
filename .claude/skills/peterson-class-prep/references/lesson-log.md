@@ -1345,6 +1345,80 @@ rains, I'll stay home* / *If I won the lottery, I'd stop working.*
 
 ---
 
+## Lesson 15 — If I Won the Lottery
+`lesson_plan_15.html` · 1 December 2026 (a Tuesday — built the same day)
+
+Stages: Warm-up → The If Toolkit → What Would You Do? → Wrap-up
+
+The topic named on lesson 14's page: real and imaginary conditionals. Pitched
+B1+ with *I wish* as the third block. Shape approved as proposed, over swapping
+*I wish* for *If I had known, I would have …* and over two blocks only. **The
+third conditional stays untaught.** Lesson 2's unreached block 6 (*if / unless*)
+is folded into block 1. No record yet of how lesson 14 went.
+
+**Language Tip chosen by Felipe from four options** (*If I have vs. If I had*,
+the one recommended · *if vs. when* · *I wish vs. I hope* · *if vs. in case*):
+he picked **I wish vs. I hope**. *in case* is in block 1's table and one fix
+card; *if vs. when* stays untaught.
+
+**Warm-up:** the review of lesson 14, four questions — what you enjoy and avoid
+doing in December · what you're tired of doing and thinking about doing instead
+· what your boss wants you to do and lets you do · something you've stopped
+doing and what you stopped to do on your last trip (the Tip). Then a new ladder
+(fifth rung: *I wish I lived by the beach. If I did, I'd go swimming every
+morning — I hope I can move there one day.*), then *What would you do?* — I ask
+· you answer · you keep it going. Answer starters: *If I have time, I'll …* ·
+*If I had a free day, I'd …* · *I'd probably …* · *I wish I could …*
+
+**Toolkit**, three blocks, three fix cards each:
+
+1. **If it rains, I'll stay home — it can really happen** — If …, I'll … /
+   unless / as long as / in case / always true, no *will*. Fix cards: *If I
+   will have time* → *If I have* · *unless it doesn't rain* → *unless it rains*
+   · *Take an umbrella if it rains later* → *in case it rains*.
+2. **If I won the lottery, I'd quit — imaginary** — If I had …, I'd … / If I
+   won …, I'd … / If I were · it weren't (*was* named as also heard) / could ·
+   might / What would you do if …? Ties to lesson 13's *If I were you*. Fix
+   cards: *If I would have a car* → *If I had* · *If I had …, I'll* → *I'd* ·
+   *What you would do* → *What would you do*.
+3. **I wish I had more time** — had / were · weren't / could / didn't have to /
+   *I wish I could, but …* as a kind no. *I wish you would(n't)* left out: it
+   breaks the step-back rule. Fix cards: *I wish I have* → *had* · *I wish I
+   can* → *could* · *I wanted that today was Friday* → *I wish today were
+   Friday* (ties to lesson 14's *want* + no *that*).
+
+**Language Tip:** *I wish vs. I hope* — not true vs. still possible; past vs.
+present. Trap: *I wish you have a good trip* → *I hope you have*. The prose
+adds *I wish you luck* / *a Merry Christmas* (a thing, no verb) and *I hope so ·
+I hope not*.
+
+**Activity:** What would you do? — a 24-card deck of two-part questions, none
+about a year off work, since that is the talk; **Change the sentence**, 24
+hand-written cards, six each of *Real — join them with the word in brackets* ·
+*It isn't real — start with If* · *Say it with I wish* · *I wish or I hope?*
+(the Tip, three each way). Then **A year off, all paid** — no roleplay, four
+prompts: where you'd go · what you'd do · what you'd miss (*in case*) · back to
+real life (*I wish*, *I hope*). Sidebar: *Real* · *Imaginary* · *I wish* · *I
+hope* · *If you get stuck*.
+
+**Wrap-up:** one recall item — a sentence each with *unless* and *in case*, what
+you'd do if you won the lottery, two wishes, one hope, and *I wish* vs. *I
+hope*.
+
+**Homework:** British Council LearnEnglish, **B1–B2 grammar** — *Conditionals:
+zero, first and second*
+(`/free-resources/grammar/b1-b2/conditionals-zero-first-second`), which covers
+*unless*, *as long as* and *in case* too. Grammar test 1, the explanation,
+Grammar test 2, then four true sentences with *If I …, I'll*, *unless* or *as
+long as*, *If I had …, I'd* and *I wish*. Verified in a browser on 1 December.
+*Wishes: 'wish' and 'if only'* (`…/wishes-wish-if-only`) was checked and left:
+it goes into *wish* + past perfect, untaught.
+
+**Next class, as named on the page:** the passive at work — *The meeting was
+moved to Friday* / *My car is being fixed.*
+
+---
+
 ## Carried over
 
 From **lesson 0**: block 6 (Yesterday) only. Blocks 1–5 were all reached, which
@@ -1405,6 +1479,9 @@ blocks were reached.
 From **lesson 13**: not yet recorded. Lesson 14 was built assuming all three
 blocks were reached.
 
+From **lesson 14**: not yet recorded. Lesson 15 was built assuming all three
+blocks were reached.
+
 ---
 
 ## Not yet covered
@@ -1417,8 +1494,11 @@ present perfect, comparing, and eating out and shopping are done:
 - ~~Opinions, agreeing and disagreeing~~ — done in lesson 12.
 - ~~should / have to / need to~~ — done in lesson 13.
 - ~~*enjoy doing* vs. *decide to do*~~ — done in lesson 14.
-- **Real vs. imaginary conditionals** — named on lesson 14's page as next.
-- **The passive at work** — the rest of the ranked list from 29 October.
+- ~~Real vs. imaginary conditionals~~ — done in lesson 15, with *I wish*.
+- **The third conditional** (*If I had known, I would have …*) and *I wish I
+  had …* for the past — offered for lesson 15 and not picked.
+- **The passive at work** — named on lesson 15's page as next; the last of the
+  ranked list from 29 October.
 - **Video calls in their own right** — lesson 6 only touched them (*you're
   breaking up*, the microphone card, three deck questions). Screen sharing,
   *you're on mute*, talking over each other, running a meeting. Named for lessons 9 and 10 and jumped both times; on 29 October Felipe
