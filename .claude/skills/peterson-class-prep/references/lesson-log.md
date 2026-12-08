@@ -1465,6 +1465,7 @@ happening now — is being* · *Someone did it for you — have or get* · *Acti
 passive?* (the Tip; the bracket says which, three each way). Then **What's
 changed at your company?** — four prompts: what was changed · what's being done
 now · what's been decided · what you get done. American spelling (*canceled*).
+*If you get stuck* sidebar group cut by Felipe on 8 December — for good.
 
 **Wrap-up:** one recall item. **Homework:** British Council LearnEnglish, B1–B2
 — *Passives* (`/free-resources/grammar/b1-b2/passives`), tests 1 and 2 and four

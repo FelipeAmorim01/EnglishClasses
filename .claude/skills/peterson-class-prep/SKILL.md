@@ -69,9 +69,9 @@ Second, an English-only class with a beginner only works if *Sorry, I don't
 understand* · *Can you say that again?* · *How do you spell that?* come out
 automatically instead of silence. They were taught as a full block in lesson 0
 and that is enough — **do not re-teach them as a block on later pages.** Felipe
-cut exactly that from lesson 1. They belong in the activity stage's
-`.language-sidebar` under *If you get stuck*, where he can reach them
-mid-conversation, which is the only moment he actually needs them.
+cut exactly that from lesson 1. Lessons 1–15 kept them as an *If you get
+stuck* group in the activity sidebar; on 8 December 2026 Felipe cut that group
+from lesson 16 and **all future pages** — do not put it back, anywhere.
 
 ### Who speaks every single item — run out loud, not written on the page
 
