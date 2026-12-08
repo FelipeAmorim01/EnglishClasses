@@ -1420,6 +1420,61 @@ moved to Friday* / *My car is being fixed.*
 
 ---
 
+## Lesson 16 — It Was Moved to Friday
+`lesson_plan_16.html` · 8 December 2026 (a Tuesday — built the same day)
+
+Stages: Warm-up → The Passive Toolkit → What's Changed? → Wrap-up
+
+The topic named on lesson 15's page: the passive at work. Pitched B1+ with
+*have / get something done* as the third block. Shape approved as proposed.
+No record yet of how lesson 15 went.
+
+**Language Tip chosen by Felipe from three options** (*active vs. passive* ·
+*I cut my hair vs. I had my hair cut* · *it is fixing vs. it is being fixed*):
+he picked **active vs. passive**. The other two are fix cards in blocks 3 and 2.
+
+**Warm-up:** the review of lesson 15, four questions — this weekend if the
+weather's good, and what you take just in case (If …, I'll · unless · in case)
+· a whole free month (If I had …, I'd) · two wishes · a hope and a wish (the
+Tip). Then a new ladder (fifth rung: *Our office is being painted, so the
+meeting was moved online — I've been told it'll be finished in March.*), then
+*What's changed at work?*
+
+**Toolkit**, three blocks:
+
+1. **It was moved to Friday** — was / were + third form · I was born · raised ·
+   by … · When was it …? Note: *happen / arrive / die* never passive. Fix cards:
+   *I born* → *I was born* · *was send* → *was sent* · *was happened* →
+   *happened*.
+2. **It's made in Brazil, it's being fixed** — is made · is being fixed · has
+   been canceled · will be · I've been told / I was asked. Fix cards: *is
+   fixing* → *is being fixed* · *is speaking* → *is spoken* · *has been cancel*
+   → *canceled*.
+3. **I had my hair cut** — had / got … done · going to get · get … every ·
+   you should get … checked. Two fix cards: *I cut my hair at the barber's* ·
+   *fix my phone at the store* → *get my phone fixed*.
+
+**Language Tip:** *Active vs. passive* — start with the person when who did it
+is the point, with the thing when what happened to it is. Trap: *They canceled
+my flight* → *My flight was canceled* (a nameless *they* is the sign).
+
+**Activity:** a 24-card deck (born, stolen, built, invited, things done for
+you), none about changes at his company, since that is the talk; **Change the
+sentence**, 24 hand-written cards, six each of *Make it passive* · *It's
+happening now — is being* · *Someone did it for you — have or get* · *Active or
+passive?* (the Tip; the bracket says which, three each way). Then **What's
+changed at your company?** — four prompts: what was changed · what's being done
+now · what's been decided · what you get done. American spelling (*canceled*).
+
+**Wrap-up:** one recall item. **Homework:** British Council LearnEnglish, B1–B2
+— *Passives* (`/free-resources/grammar/b1-b2/passives`), tests 1 and 2 and four
+true sentences about his job. Verified in a browser on 8 December.
+
+**Next class:** none named on the page — the 29 October ranked list is
+finished. See *Not yet covered*.
+
+---
+
 ## Carried over
 
 From **lesson 0**: block 6 (Yesterday) only. Blocks 1–5 were all reached, which
@@ -1483,6 +1538,9 @@ blocks were reached.
 From **lesson 14**: not yet recorded. Lesson 15 was built assuming all three
 blocks were reached.
 
+From **lesson 15**: not yet recorded. Lesson 16 was built assuming all three
+blocks were reached.
+
 ---
 
 ## Not yet covered
@@ -1498,8 +1556,7 @@ present perfect, comparing, and eating out and shopping are done:
 - ~~Real vs. imaginary conditionals~~ — done in lesson 15, with *I wish*.
 - **The third conditional** (*If I had known, I would have …*) and *I wish I
   had …* for the past — offered for lesson 15 and not picked.
-- **The passive at work** — named on lesson 15's page as next; the last of the
-  ranked list from 29 October.
+- ~~The passive at work~~ — done in lesson 16.
 - **Video calls in their own right** — lesson 6 only touched them (*you're
   breaking up*, the microphone card, three deck questions). Screen sharing,
   *you're on mute*, talking over each other, running a meeting. Named for lessons 9 and 10 and jumped both times; on 29 October Felipe

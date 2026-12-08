@@ -128,4 +128,10 @@ window.LESSONS_BY_STUDENT.Peterson = [
     date: "3 December 2026",
     desc: "Real and imaginary if: a quick review of last class, unless, as long as and in case, If I had … I'd …, I wish I had more time, and I wish vs. I hope.",
   },
+  {
+    file: "lesson_plan_16.html",
+    title: "It Was Moved to Friday",
+    date: "8 December 2026",
+    desc: "The passive at work: a quick review of last class, it was moved and I was born, it's being fixed and it has been canceled, I had my hair cut, and active vs. passive.",
+  },
 ];
