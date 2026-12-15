@@ -82,8 +82,33 @@ window.LESSONS_BY_STUDENT.Raffa = [
   },
   {
     file: "lesson_plan_9.html",
+    paid: true,
     title: "What Would You Do?",
     date: "30 October 2026",
     desc: "Hypotheticals and dilemmas: saying yes, never and I'd be torn the way it's actually said, wish vs. hope, and three rounds of what-would-you-do.",
+  },
+  {
+    file: "lesson_plan_10.html",
+    soon: true,
+    paid: true,
+    title: "Topic to be announced",
+    date: "18 December 2026",
+    desc: "Class booked and paid; the topic and page are still to come.",
+  },
+  {
+    file: "lesson_plan_11.html",
+    soon: true,
+    paid: true,
+    title: "Topic to be announced",
+    date: "25 December 2026",
+    desc: "Class booked and paid; the topic and page are still to come.",
+  },
+  {
+    file: "lesson_plan_12.html",
+    soon: true,
+    paid: true,
+    title: "Topic to be announced",
+    date: "1 January 2027",
+    desc: "Class booked and paid; the topic and page are still to come.",
   },
 ];
