@@ -1476,6 +1476,48 @@ finished. See *Not yet covered*.
 
 ---
 
+## Lesson 17 — If I Had Known
+`lesson_plan_17.html` · 17 December 2026 (built 10 December)
+
+Stages: Warm-up → The Looking-Back Toolkit → What If? → Wrap-up
+
+Topic picked by Felipe from three (third conditional · vocabulary page · video
+calls). *should have* was not re-taught (lesson 13 block 3).
+
+**Warm-up:** review of lesson 16 — born / raised / built · is being / has been
+· had … done · passive vs. active (the Tip). Ladder fifth rung: *I wish I
+hadn't taken that job — if I'd stayed, I would have been promoted by now.*
+Then *Looking back*.
+
+**Toolkit**, three blocks:
+
+1. **If I had known, I would have called** — had had · could have / might
+   have · *I'd've* / *If I'd* listen-and-repeat. Fix cards: *If I knew, I would
+   have* · *would finished* → *had had … would have finished*.
+2. **If I hadn't missed the bus** — hadn't … wouldn't have · would never have
+   · What would you have done if …? · short answers. Fix cards: *If I didn't
+   miss … I wasn't late* · *What would you do if you didn't get the job?*
+3. **I wish I had studied** — I wish I had / hadn't · I wish you had · I don't
+   regret / I'm glad I. Fix cards: *I wish I studied* · *I regret to buy*.
+
+**Language Tip:** *The if half vs. the would half.* Trap: *If I would have
+known* → *If I had known*.
+
+**Activity:** 24-question deck (none about his job or turning points);
+**Change the sentence**, 24 cards, six each of *Imagine it was different* ·
+*Imagine it didn't happen* · *Make it a wish about the past* · *Fix the if
+half*. Then **The turning points in your life** — your job · a lucky chance ·
+a regret · this year.
+
+**Homework:** British Council LearnEnglish, B1–B2 — *Conditionals: third and
+mixed* (`/free-resources/grammar/b1-b2/conditionals-third-mixed`), third
+conditional part only, Grammar test 1, four true sentences. Verified in a
+browser on 10 December.
+
+**Next class:** none named.
+
+---
+
 ## Carried over
 
 From **lesson 0**: block 6 (Yesterday) only. Blocks 1–5 were all reached, which
@@ -1542,6 +1584,9 @@ blocks were reached.
 From **lesson 15**: not yet recorded. Lesson 16 was built assuming all three
 blocks were reached.
 
+From **lesson 16**: not yet recorded. Lesson 17 was built assuming all three
+blocks were reached.
+
 ---
 
 ## Not yet covered
@@ -1555,8 +1600,7 @@ present perfect, comparing, and eating out and shopping are done:
 - ~~should / have to / need to~~ — done in lesson 13.
 - ~~*enjoy doing* vs. *decide to do*~~ — done in lesson 14.
 - ~~Real vs. imaginary conditionals~~ — done in lesson 15, with *I wish*.
-- **The third conditional** (*If I had known, I would have …*) and *I wish I
-  had …* for the past — offered for lesson 15 and not picked.
+- ~~The third conditional and *I wish I had …*~~ — done in lesson 17.
 - ~~The passive at work~~ — done in lesson 16.
 - **Video calls in their own right** — lesson 6 only touched them (*you're
   breaking up*, the microphone card, three deck questions). Screen sharing,

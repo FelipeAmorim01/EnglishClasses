@@ -134,4 +134,10 @@ window.LESSONS_BY_STUDENT.Peterson = [
     date: "8 December 2026",
     desc: "The passive at work: a quick review of last class, it was moved and I was born, it's being fixed and it has been canceled, I had my hair cut, and active vs. passive.",
   },
+  {
+    file: "lesson_plan_17.html",
+    title: "If I Had Known",
+    date: "17 December 2026",
+    desc: "The third conditional: a quick review of last class, if I had known I would have, if I hadn't missed the bus, I wish I had and I wish I hadn't, and no would after if.",
+  },
 ];
