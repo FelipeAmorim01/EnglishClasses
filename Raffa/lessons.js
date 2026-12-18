@@ -89,11 +89,10 @@ window.LESSONS_BY_STUDENT.Raffa = [
   },
   {
     file: "lesson_plan_10.html",
-    soon: true,
     paid: true,
-    title: "Topic to be announced",
+    title: "Year in Review",
     date: "18 December 2026",
-    desc: "Class booked and paid; the topic and page are still to come.",
+    desc: "Looking back on 2026 and ahead to 2027 — a short toolkit, make vs. do, and three rounds of conversation.",
   },
   {
     file: "lesson_plan_11.html",

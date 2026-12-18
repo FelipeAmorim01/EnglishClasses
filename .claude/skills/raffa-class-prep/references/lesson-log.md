@@ -515,6 +515,19 @@ any order. The voice note about a decision being thought over was dropped.
 
 ---
 
+## Lesson 10 — Year in Review (18 December 2026)
+
+Felipe asked for light vocabulary and mostly conversation. Toolkit is one
+six-row table only (no idiom grid): looking back · all in all · overall · it
+flew by · where did the year go? · it turned out · I ended up · the highlight /
+low point was · I'm planning / hoping / going to try to · we'll see · fingers
+crossed. Rule: make vs. do. Stage 3: question deck on 2026, "2026 awards"
+category deck, 2027 follow-up threads. Sidebar: What about you? · How come? ·
+Same here · I'm not so sure · I see what you mean, but… · Fair enough.
+No homework.
+
+---
+
 ## Rules used so far
 
 One per lesson, at the bottom of stage 2. Don't repeat one.
@@ -523,6 +536,7 @@ One per lesson, at the bottom of stage 2. Don't repeat one.
 - L7 — *be cold* vs. *have a cold* (*estar com* → *be* + adj. / *have got* + *a* + noun)
 - L8 — *remember* vs. *remind* (*lembrar*)
 - L9 — *wish* vs. *hope* (*desejar*)
+- L10 — *make* vs. *do* (*fazer*)
 
 Queued, roughly best first (Portuguese-interference ones first, since those are
 errors he actually produces): *make* vs. *do* · *say* vs. *tell* · *either /
