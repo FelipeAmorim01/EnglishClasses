@@ -524,7 +524,7 @@ low point was · I'm planning / hoping / going to try to · we'll see · fingers
 crossed. Rule: make vs. do. Stage 3: question deck on 2026, "2026 awards"
 category deck, 2027 follow-up threads. Sidebar: What about you? · How come? ·
 Same here · I'm not so sure · I see what you mean, but… · Fair enough.
-Homework: a short "year in review" text I wrote, to read aloud and spot the phrases and make/do in it.
+Homework: read The Week, "The secret to keeping a New Year’s resolution" (theweek.com), and bring one 2027 resolution.
 
 ---
 
