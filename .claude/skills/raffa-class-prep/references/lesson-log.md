@@ -524,7 +524,7 @@ low point was · I'm planning / hoping / going to try to · we'll see · fingers
 crossed. Rule: make vs. do. Stage 3: question deck on 2026, "2026 awards"
 category deck, 2027 follow-up threads. Sidebar: What about you? · How come? ·
 Same here · I'm not so sure · I see what you mean, but… · Fair enough.
-Homework: read The Week, "The secret to keeping a New Year’s resolution" (theweek.com), and bring one 2027 resolution.
+Homework: watch Matt Cutts, "Try something new for 30 days" (TED, YouTube UNP03fDSj1U), and bring a 30-day challenge for January. (The Week article was paywalled.)
 
 ---
 
