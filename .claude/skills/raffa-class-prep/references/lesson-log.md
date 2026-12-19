@@ -515,7 +515,7 @@ any order. The voice note about a decision being thought over was dropped.
 
 ---
 
-## Lesson 10 — Year in Review (18 December 2026)
+## Lesson 10 — Year in Review (19 December 2026)
 
 Felipe asked for light vocabulary and mostly conversation. Toolkit is one
 six-row table only (no idiom grid): looking back · all in all · overall · it

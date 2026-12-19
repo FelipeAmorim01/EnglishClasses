@@ -91,7 +91,7 @@ window.LESSONS_BY_STUDENT.Raffa = [
     file: "lesson_plan_10.html",
     paid: true,
     title: "Year in Review",
-    date: "18 December 2026",
+    date: "19 December 2026",
     desc: "Looking back on 2026 and ahead to 2027 — a short toolkit, make vs. do, and three rounds of conversation.",
   },
   {
