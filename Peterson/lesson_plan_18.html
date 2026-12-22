@@ -1,0 +1,2226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>English Conversation — Lesson 18</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #f5f2ee;
+        --surface: #ffffff;
+        --surface2: #ede9e3;
+        --border: #d8d2c8;
+        --accent: #2d5f3f;
+        --accent-light: #e8f0eb;
+        --accent2: #b85c2a;
+        --text: #1a1a18;
+        --muted: #7a7368;
+        --sidebar-w: 210px;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Inter", sans-serif;
+        font-size: 15px;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* HEADER */
+      header {
+        background: var(--surface);
+        padding: 20px 40px;
+        border-bottom: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      header h1 {
+        font-family: "Lora", serif;
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: var(--accent);
+        letter-spacing: -0.01em;
+      }
+
+      header .subtitle {
+        font-size: 0.75rem;
+        color: var(--muted);
+        margin-top: 2px;
+        letter-spacing: 0.03em;
+      }
+
+      .tag {
+        font-size: 0.7rem;
+        border: 1px solid var(--border);
+        padding: 3px 10px;
+        border-radius: 2px;
+        color: var(--muted);
+        background: var(--bg);
+      }
+
+      .back-link {
+        font-size: 0.72rem;
+        letter-spacing: 0.03em;
+        color: var(--muted);
+        text-decoration: none;
+        border: 1px solid var(--border);
+        background: var(--bg);
+        padding: 7px 14px;
+        white-space: nowrap;
+        transition:
+          border-color 0.12s,
+          color 0.12s;
+      }
+
+      .back-link:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+
+      /* PROGRESS */
+      .progress-wrap {
+        height: 3px;
+        background: var(--border);
+      }
+      .progress-fill {
+        height: 3px;
+        background: var(--accent);
+        transition: width 0.4s ease;
+        width: 0%;
+      }
+
+      /* LAYOUT */
+      main {
+        flex: 1;
+        display: flex;
+      }
+
+      /* SIDEBAR */
+      aside {
+        width: var(--sidebar-w);
+        min-width: var(--sidebar-w);
+        background: var(--surface);
+        border-right: 1px solid var(--border);
+        padding: 28px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .nav-item {
+        padding: 11px 20px;
+        cursor: pointer;
+        border-left: 3px solid transparent;
+        transition:
+          background 0.12s,
+          border-color 0.12s;
+        user-select: none;
+      }
+
+      .nav-item:hover {
+        background: var(--bg);
+      }
+
+      .nav-item.active {
+        border-left-color: var(--accent);
+        background: var(--accent-light);
+      }
+
+      .nav-item.done {
+        opacity: 0.45;
+      }
+
+      .nav-num {
+        font-size: 0.6rem;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        margin-bottom: 2px;
+      }
+
+      .nav-label {
+        font-size: 0.82rem;
+        font-weight: 500;
+        color: var(--text);
+        line-height: 1.3;
+      }
+
+      .nav-item.active .nav-label {
+        color: var(--accent);
+      }
+
+      /* CONTENT */
+      .content {
+        flex: 1;
+        padding: 44px 52px;
+        overflow-y: auto;
+        max-height: calc(100vh - 106px);
+      }
+
+      .stage {
+        display: none;
+      }
+      .stage.active {
+        display: block;
+        animation: fadeUp 0.25s ease;
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(6px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* STAGE HEADER */
+      .stage-eyebrow {
+        font-size: 0.68rem;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--muted);
+        margin-bottom: 8px;
+      }
+
+      .stage-title {
+        font-family: "Lora", serif;
+        font-size: 2rem;
+        font-weight: 600;
+        color: var(--text);
+        line-height: 1.15;
+        margin-bottom: 6px;
+      }
+
+      .stage-title em {
+        color: var(--accent);
+        font-style: italic;
+      }
+
+      .stage-sub {
+        font-size: 0.85rem;
+        color: var(--muted);
+        margin-bottom: 36px;
+        line-height: 1.5;
+      }
+
+      /* QUESTION CARDS */
+      .q-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 32px;
+      }
+
+      .q-list li {
+        font-family: "Lora", serif;
+        font-size: 1rem;
+        font-style: italic;
+        color: var(--accent);
+        background: var(--accent-light);
+        border-left: 3px solid var(--accent);
+        padding: 13px 18px;
+        line-height: 1.5;
+      }
+
+      /* VOCAB TABLE */
+      .vocab-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.85rem;
+        margin-bottom: 28px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+      }
+
+      .vocab-table th {
+        text-align: left;
+        padding: 10px 16px;
+        font-size: 0.68rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+        background: var(--surface2);
+        border-bottom: 1px solid var(--border);
+        font-weight: 600;
+      }
+
+      .vocab-table td {
+        padding: 12px 16px;
+        border-bottom: 1px solid var(--border);
+        line-height: 1.6;
+        vertical-align: top;
+      }
+
+      .vocab-table tr:last-child td {
+        border-bottom: none;
+      }
+
+      .vocab-table td:first-child {
+        color: var(--muted);
+        font-style: italic;
+      }
+
+      .vocab-table td:nth-child(2) {
+        color: var(--accent);
+        font-weight: 600;
+      }
+
+      /* SECTION LABEL */
+      .section-label {
+        font-size: 0.68rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--muted);
+        font-weight: 600;
+        margin-bottom: 12px;
+        margin-top: 28px;
+      }
+
+      .section-label:first-of-type {
+        margin-top: 0;
+      }
+
+      .divider {
+        height: 1px;
+        background: var(--border);
+        margin: 28px 0;
+      }
+
+      /* IDIOM SPOTLIGHT */
+      .idiom-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        margin-bottom: 28px;
+      }
+
+      .idiom-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-top: 3px solid var(--accent2);
+        padding: 16px 20px;
+      }
+
+      .idiom-term {
+        font-family: "Lora", serif;
+        font-style: italic;
+        font-weight: 600;
+        font-size: 1.02rem;
+        color: var(--accent2);
+        margin-bottom: 5px;
+      }
+
+      .idiom-meaning {
+        font-size: 0.82rem;
+        color: var(--text);
+        line-height: 1.5;
+        margin-bottom: 8px;
+      }
+
+      .idiom-example {
+        font-size: 0.78rem;
+        color: var(--muted);
+        border-left: 2px solid var(--border);
+        padding-left: 10px;
+        line-height: 1.5;
+      }
+
+      /* SCENARIOS */
+      .scenario-intro {
+        background: var(--accent);
+        color: #fff;
+        padding: 24px 28px;
+        margin-bottom: 28px;
+      }
+
+      .scenario-intro .intro-label {
+        font-size: 0.65rem;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        opacity: 0.7;
+        margin-bottom: 8px;
+      }
+
+      .scenario-intro p {
+        font-family: "Lora", serif;
+        font-size: 1.05rem;
+        font-style: italic;
+        line-height: 1.6;
+      }
+
+      .scenario-block {
+        margin-bottom: 40px;
+      }
+
+      .scenario-name {
+        font-family: "Lora", serif;
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: var(--text);
+        margin-bottom: 4px;
+      }
+
+      .scenario-name span {
+        color: var(--muted);
+        font-family: "Inter", sans-serif;
+        font-size: 0.72rem;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        font-style: normal;
+      }
+
+      .scenario-numbers {
+        font-size: 0.8rem;
+        color: var(--muted);
+        margin-bottom: 16px;
+        line-height: 1.6;
+      }
+
+      .position-split {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        margin-bottom: 14px;
+      }
+
+      .position-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        padding: 18px 20px;
+      }
+
+      .position-card.mine {
+        border-left: 3px solid var(--accent);
+      }
+
+      .position-card.counterpart {
+        border-left: 3px solid var(--accent2);
+      }
+
+      .position-role {
+        font-size: 0.65rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--muted);
+        margin-bottom: 8px;
+      }
+
+      .position-card ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .position-card li {
+        font-size: 0.83rem;
+        color: var(--text);
+        line-height: 1.5;
+        padding-left: 12px;
+        border-left: 2px solid var(--border);
+      }
+
+      .reveal-toggle {
+        font-family: "Inter", sans-serif;
+        font-size: 0.72rem;
+        font-weight: 500;
+        letter-spacing: 0.03em;
+        color: var(--accent2);
+        background: none;
+        border: 1px dashed var(--accent2);
+        padding: 6px 14px;
+        cursor: pointer;
+        margin-bottom: 10px;
+      }
+
+      .reveal-toggle:hover {
+        background: #fbf1ea;
+      }
+
+      .position-card.counterpart .position-content {
+        display: none;
+      }
+
+      .position-card.counterpart.revealed .position-content {
+        display: block;
+      }
+
+      .position-card.counterpart .hint-text {
+        font-size: 0.78rem;
+        color: var(--muted);
+        font-style: italic;
+      }
+
+      .position-card.counterpart.revealed .hint-text {
+        display: none;
+      }
+
+      .vocab-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 8px;
+      }
+
+      .chip {
+        font-size: 0.75rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        padding: 4px 12px;
+        color: var(--accent);
+        font-weight: 500;
+      }
+
+      .chip-group-label {
+        font-size: 0.7rem;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-bottom: 8px;
+      }
+
+      /* ROLEPLAY LAYOUT — scenarios + sticky language sidebar side by side */
+      .negotiation-layout {
+        display: grid;
+        grid-template-columns: 1fr 230px;
+        gap: 36px;
+        align-items: start;
+      }
+
+      .language-sidebar {
+        position: sticky;
+        top: 0;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        padding: 18px 18px;
+      }
+
+      .language-sidebar .section-label {
+        margin-top: 0;
+        margin-bottom: 16px;
+      }
+
+      .language-sidebar .chip-group {
+        margin-bottom: 16px;
+      }
+
+      .language-sidebar .chip-group:last-child {
+        margin-bottom: 0;
+      }
+
+      .language-sidebar .vocab-chips {
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .language-sidebar .chip {
+        font-size: 0.72rem;
+        line-height: 1.4;
+        width: 100%;
+      }
+
+      @media (max-width: 900px) {
+        .negotiation-layout {
+          grid-template-columns: 1fr;
+        }
+        .language-sidebar {
+          position: static;
+        }
+      }
+
+      /* WRAP-UP */
+      .apply-box {
+        background: var(--accent-light);
+        border-left: 3px solid var(--accent);
+        padding: 24px 28px;
+        margin-bottom: 32px;
+      }
+
+      .apply-box .apply-label {
+        font-size: 0.65rem;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--accent);
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+
+      .apply-box .apply-lead {
+        font-family: "Lora", serif;
+        font-style: italic;
+        font-size: 1rem;
+        color: var(--text);
+        line-height: 1.6;
+        margin-bottom: 18px;
+      }
+
+      .apply-steps {
+        list-style: none;
+        counter-reset: apply-counter;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .apply-steps li {
+        counter-increment: apply-counter;
+        display: flex;
+        gap: 12px;
+        font-size: 0.88rem;
+        color: var(--text);
+        line-height: 1.5;
+      }
+
+      .apply-steps li::before {
+        content: counter(apply-counter);
+        flex-shrink: 0;
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        background: var(--accent);
+        color: #fff;
+        font-size: 0.72rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .apply-steps li strong {
+        color: var(--accent);
+      }
+
+      .reflection-grid {
+        border: 1px solid var(--border);
+        background: var(--surface);
+        overflow: hidden;
+        margin-bottom: 28px;
+      }
+
+      .reflection-row {
+        display: grid;
+        grid-template-columns: 160px 1fr;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .reflection-row:last-child {
+        border-bottom: none;
+      }
+
+      .reflection-label {
+        padding: 16px 18px;
+        background: var(--surface2);
+        font-size: 0.72rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+      }
+
+      .reflection-content a,
+      .q-list a {
+        color: var(--accent);
+        text-decoration: none;
+        border-bottom: 1px solid var(--accent2);
+        padding-bottom: 1px;
+        transition: color 0.12s;
+      }
+
+      .reflection-content a:hover,
+      .q-list a:hover {
+        color: var(--accent2);
+      }
+
+      .reflection-content {
+        padding: 16px 20px;
+        font-size: 0.85rem;
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      /* NAVBAR */
+      .nav-bar {
+        background: var(--surface);
+        border-top: 1px solid var(--border);
+        padding: 16px 40px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .btn {
+        font-family: "Inter", sans-serif;
+        font-size: 0.78rem;
+        font-weight: 500;
+        letter-spacing: 0.04em;
+        padding: 9px 22px;
+        cursor: pointer;
+        border: 1px solid var(--border);
+        background: none;
+        color: var(--text);
+        transition: all 0.12s;
+      }
+
+      .btn:hover:not(:disabled) {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+
+      .btn.primary {
+        background: var(--accent);
+        color: #fff;
+        border-color: var(--accent);
+      }
+
+      .btn.primary:hover:not(:disabled) {
+        background: #1e4a2e;
+        border-color: #1e4a2e;
+        color: #fff;
+      }
+
+      .btn:disabled {
+        opacity: 0.25;
+        cursor: not-allowed;
+      }
+
+      .step-counter {
+        font-size: 0.72rem;
+        color: var(--muted);
+      }
+
+      /* MOBILE — desktop layout is untouched above this line */
+      @media (max-width: 720px) {
+        .idiom-grid,
+        .position-split,
+        .fix-grid {
+          grid-template-columns: 1fr;
+        }
+
+        header {
+          padding: 14px 18px;
+          gap: 12px;
+        }
+
+        .back-link {
+          font-size: 0.68rem;
+          padding: 6px 10px;
+        }
+
+        header h1 {
+          font-size: 1.15rem;
+        }
+
+        main {
+          flex-direction: column;
+        }
+
+        /* sidebar becomes a horizontal tab strip */
+        aside {
+          width: 100%;
+          min-width: 0;
+          flex-direction: row;
+          gap: 0;
+          padding: 0;
+          border-right: none;
+          border-bottom: 1px solid var(--border);
+          overflow-x: auto;
+          scrollbar-width: none;
+        }
+
+        aside::-webkit-scrollbar {
+          display: none;
+        }
+
+        .nav-item {
+          flex: 0 0 auto;
+          padding: 12px 16px;
+          border-left: none;
+          border-bottom: 3px solid transparent;
+          white-space: nowrap;
+        }
+
+        .nav-item.active {
+          border-bottom-color: var(--accent);
+        }
+
+        .nav-num {
+          display: none;
+        }
+
+        .content {
+          padding: 26px 18px 34px;
+          max-height: none;
+          overflow-y: visible;
+        }
+
+        .stage-title {
+          font-size: 1.5rem;
+        }
+
+        .stage-sub {
+          margin-bottom: 26px;
+        }
+
+        .q-list li {
+          font-size: 0.95rem;
+          padding: 12px 14px;
+        }
+
+        /* table rows stack into cards */
+        .vocab-table,
+        .vocab-table tbody,
+        .vocab-table tr,
+        .vocab-table td {
+          display: block;
+          width: 100%;
+        }
+
+        .vocab-table thead {
+          display: none;
+        }
+
+        .vocab-table tr {
+          padding: 12px 14px;
+          border-bottom: 1px solid var(--border);
+        }
+
+        .vocab-table tr:last-child {
+          border-bottom: none;
+        }
+
+        .vocab-table td {
+          padding: 2px 0;
+          border-bottom: none;
+        }
+
+        .vocab-table td:nth-child(2)::before {
+          content: "→ ";
+        }
+
+        .scenario-intro {
+          padding: 18px 20px;
+        }
+
+        .scenario-intro p {
+          font-size: 0.95rem;
+        }
+
+        .scenario-block {
+          margin-bottom: 32px;
+        }
+
+        .apply-box {
+          padding: 18px 20px;
+        }
+
+        .reflection-row {
+          grid-template-columns: 1fr;
+        }
+
+        .reflection-label {
+          padding: 10px 16px;
+        }
+
+        .reflection-content {
+          padding: 12px 16px;
+        }
+
+        /* keep Previous / Next reachable while scrolling */
+        .nav-bar {
+          position: sticky;
+          bottom: 0;
+          padding: 12px 16px;
+          gap: 10px;
+        }
+
+        .btn {
+          padding: 9px 16px;
+        }
+      }
+
+      /* ---------- THE STORY MACHINE ---------- */
+      /* grid items default to min-width:auto, which lets the wider panels
+         push the whole page past the viewport — this stops that */
+      .negotiation-main {
+        min-width: 0;
+      }
+
+      .panel-note {
+        font-size: 0.78rem;
+        color: var(--muted);
+        line-height: 1.55;
+      }
+
+      /* the prompt deck */
+      .prompt-deck {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-top: 3px solid var(--accent2);
+        padding: 24px 26px 22px;
+        margin-bottom: 20px;
+      }
+
+      .prompt-card {
+        min-height: 96px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .prompt-text {
+        font-family: "Lora", serif;
+        font-size: 1.5rem;
+        font-weight: 600;
+        line-height: 1.35;
+        color: var(--accent);
+        letter-spacing: -0.01em;
+      }
+
+      .prompt-text.empty {
+        color: var(--muted);
+        font-style: italic;
+        font-weight: 400;
+        font-size: 1.15rem;
+      }
+
+      .deck-controls {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        flex-wrap: wrap;
+        margin-top: 20px;
+        padding-top: 18px;
+        border-top: 1px solid var(--border);
+      }
+
+      .deck-count {
+        font-size: 0.72rem;
+        color: var(--muted);
+        margin-left: auto;
+      }
+
+      @media (max-width: 1180px) {
+      }
+
+      .reset-row {
+        margin-top: 22px;
+        display: flex;
+        justify-content: flex-end;
+      }
+
+      /* ---------- THE REACTION DRILL ---------- */
+      .drill-panel {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-top: 3px solid var(--accent2);
+        padding: 24px 26px 22px;
+        margin-bottom: 18px;
+      }
+
+      .drill-line {
+        font-family: "Lora", serif;
+        font-size: 1.3rem;
+        font-weight: 600;
+        line-height: 1.4;
+        color: var(--accent);
+        min-height: 72px;
+        display: flex;
+        align-items: center;
+        letter-spacing: -0.01em;
+      }
+
+      .drill-line.empty {
+        color: var(--muted);
+        font-style: italic;
+        font-weight: 400;
+        font-size: 1.05rem;
+      }
+
+      .drill-controls {
+        margin-top: 18px;
+        padding-top: 16px;
+        border-top: 1px solid var(--border);
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .drill-controls .spacer {
+        flex: 1;
+      }
+
+      .drill-status {
+        font-size: 0.85rem;
+        color: var(--muted);
+        line-height: 1.6;
+        padding-left: 2px;
+      }
+
+      .drill-status strong {
+        color: var(--accent);
+      }
+
+      @media (max-width: 720px) {
+        .prompt-deck {
+          padding: 20px;
+        }
+
+        .prompt-text {
+          font-size: 1.25rem;
+        }
+
+        .drill-panel {
+          padding: 20px;
+        }
+
+        .drill-line {
+          font-size: 1.1rem;
+        }
+
+        .deck-count {
+          margin-left: 0;
+          width: 100%;
+        }
+      }
+
+      /* ==================================================================
+         BEGINNER-TRACK COMPONENTS
+         ================================================================== */
+
+      /* Ladder — five sentences, easiest first */
+      .ladder {
+        border: 1px solid var(--border);
+        background: var(--surface);
+        margin-bottom: 28px;
+      }
+
+      .ladder-step {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        padding: 14px 18px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .ladder-step:last-child {
+        border-bottom: none;
+      }
+
+      .ladder-num {
+        flex: 0 0 auto;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: var(--accent-light);
+        color: var(--accent);
+        font-size: 0.7rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 2px;
+      }
+
+      .ladder-body {
+        min-width: 0;
+      }
+
+      .ladder-say {
+        font-family: "Lora", serif;
+        font-size: 1.02rem;
+        font-style: italic;
+        line-height: 1.5;
+      }
+
+      .ladder-note {
+        font-size: 0.72rem;
+        color: var(--muted);
+        margin-top: 4px;
+        letter-spacing: 0.02em;
+      }
+
+      /* Fix cards — a wrong form struck out, the right one beside it */
+      .fix-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        margin-bottom: 28px;
+      }
+
+      .fix-card {
+        border: 1px solid var(--border);
+        background: var(--surface);
+        padding: 14px 16px;
+      }
+
+      .fix-bad {
+        font-family: "Lora", serif;
+        font-size: 0.95rem;
+        color: var(--muted);
+        text-decoration: line-through;
+        text-decoration-color: var(--accent2);
+        margin-bottom: 6px;
+      }
+
+      .fix-bad::before {
+        content: "✗ ";
+        text-decoration: none;
+        color: var(--accent2);
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+      }
+
+      .fix-good {
+        font-family: "Lora", serif;
+        font-size: 1.02rem;
+        font-weight: 600;
+        color: var(--accent);
+      }
+
+      .fix-good::before {
+        content: "✓ ";
+        font-family: "Inter", sans-serif;
+      }
+
+      .fix-note {
+        font-size: 0.74rem;
+        color: var(--muted);
+        margin-top: 7px;
+        line-height: 1.5;
+      }
+
+      /* Word bank — compact chips with no functional grouping */
+      .word-bank {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+        margin-bottom: 18px;
+      }
+
+      .word-bank .chip {
+        background: var(--surface);
+      }
+
+      @media (max-width: 720px) {
+        .fix-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .ladder-step {
+          padding: 12px 14px;
+        }
+
+        .ladder-say {
+          font-size: 0.95rem;
+        }
+      }
+
+      .apply-box p.apply-text {
+        font-size: 0.88rem;
+        line-height: 1.65;
+        color: var(--text);
+        margin-bottom: 16px;
+      }
+
+      .apply-link {
+        display: inline-block;
+        font-size: 0.78rem;
+        font-weight: 500;
+        letter-spacing: 0.04em;
+        padding: 9px 18px;
+        border: 1px solid var(--accent);
+        background: var(--accent);
+        color: #fff;
+        text-decoration: none;
+        transition:
+          background 0.12s,
+          border-color 0.12s;
+      }
+
+      .apply-link:hover {
+        background: #1e4a2e;
+        border-color: #1e4a2e;
+      }
+
+      /* ---------- LANGUAGE TIP (stage 2 closer, recurring) ---------- */
+      .rule-box {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-top: 3px solid var(--accent2);
+        padding: 22px 26px 24px;
+      }
+
+      .rule-badge {
+        display: inline-block;
+        font-size: 0.6rem;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        font-weight: 600;
+        color: #fff;
+        background: var(--accent2);
+        padding: 4px 10px;
+        margin-bottom: 11px;
+      }
+
+      .rule-title {
+        font-family: "Lora", serif;
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: var(--accent2);
+        margin-bottom: 5px;
+      }
+
+      .rule-lead {
+        font-size: 0.85rem;
+        color: var(--text);
+        line-height: 1.6;
+        margin-bottom: 18px;
+        padding-bottom: 16px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .rule-split {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        margin-bottom: 18px;
+      }
+
+      .rule-card {
+        background: var(--bg);
+        border-left: 3px solid var(--accent);
+        padding: 15px 18px;
+        min-width: 0;
+      }
+
+      .rule-card-head {
+        font-size: 0.68rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+        font-weight: 600;
+        margin-bottom: 9px;
+      }
+
+      .rule-formula {
+        font-family: "Inter", sans-serif;
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: var(--accent);
+        background: var(--accent-light);
+        padding: 7px 11px;
+        margin-bottom: 11px;
+        line-height: 1.5;
+      }
+
+      .rule-formula span {
+        color: var(--accent2);
+      }
+
+      .rule-card ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+      }
+
+      .rule-card li {
+        font-family: "Lora", serif;
+        font-style: italic;
+        font-size: 0.9rem;
+        color: var(--text);
+        line-height: 1.45;
+      }
+
+      .rule-trap {
+        background: #fbf1ea;
+        border-left: 3px solid var(--accent2);
+        padding: 14px 18px;
+        margin-bottom: 16px;
+      }
+
+      .rule-trap-label {
+        font-size: 0.62rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--accent2);
+        font-weight: 600;
+        margin-bottom: 8px;
+      }
+
+      .rule-trap p {
+        font-size: 0.86rem;
+        color: var(--text);
+        line-height: 1.65;
+      }
+
+      .rule-trap p + p {
+        margin-top: 7px;
+      }
+
+      .rule-trap em {
+        font-family: "Lora", serif;
+        font-size: 0.95rem;
+      }
+
+      .rule-say {
+        border-top: 1px solid var(--border);
+        padding-top: 16px;
+      }
+
+      .rule-say-label {
+        font-size: 0.62rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--muted);
+        font-weight: 600;
+        margin-bottom: 9px;
+      }
+
+      .rule-say ol {
+        margin-left: 18px;
+      }
+
+      .rule-say li {
+        font-family: "Lora", serif;
+        font-style: italic;
+        font-size: 0.92rem;
+        color: var(--text);
+        line-height: 1.5;
+        margin-bottom: 5px;
+      }
+
+      /* ---------- Transformation deck — the instruction line ---------- */
+      .trans-task {
+        display: flex;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: 9px;
+        margin-bottom: 4px;
+      }
+
+      .trans-task-label {
+        font-size: 0.62rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--muted);
+        font-weight: 600;
+      }
+
+      .trans-task-value {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--accent2);
+        letter-spacing: -0.01em;
+      }
+
+      .trans-task-value.waiting {
+        font-weight: 400;
+        font-style: italic;
+        color: var(--muted);
+      }
+
+      @media (max-width: 720px) {
+        .rule-split {
+          grid-template-columns: 1fr;
+        }
+
+        .rule-box {
+          padding: 18px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>English Conversation</h1>
+        <div class="subtitle">Things Are Looking Up — Lesson 18</div>
+      </div>
+      <a class="back-link" href="index.html">&larr; All classes</a>
+    </header>
+
+    <div class="progress-wrap">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+
+    <main>
+      <aside>
+        <div class="nav-item active" onclick="goTo(0)">
+          <div class="nav-num">01</div>
+          <div class="nav-label">Warm-up</div>
+        </div>
+        <div class="nav-item" onclick="goTo(1)">
+          <div class="nav-num">02</div>
+          <div class="nav-label">The Change Toolkit</div>
+        </div>
+        <div class="nav-item" onclick="goTo(2)">
+          <div class="nav-num">03</div>
+          <div class="nav-label">What's Changing?</div>
+        </div>
+        <div class="nav-item" onclick="goTo(3)">
+          <div class="nav-num">04</div>
+          <div class="nav-label">Wrap-up</div>
+        </div>
+      </aside>
+
+      <div class="content">
+        <!-- ============================================================
+             STAGE 0: WARM-UP
+             ============================================================ -->
+        <div class="stage active" id="stage-0">
+          <div class="stage-eyebrow">Stage 01 of 04</div>
+          <div class="stage-title">Warm-up: <em>ups and downs</em></div>
+          <div class="stage-sub"></div>
+
+          <div class="section-label">Last class — a quick review</div>
+          <p class="panel-note" style="margin-bottom: 16px">
+            Four questions with last class's words. Answer with something true,
+            and use the words under the question.
+          </p>
+          <div class="idiom-grid">
+            <div class="idiom-card">
+              <div class="idiom-term">
+                What's something you found out too late this year? What would you have done if you had known earlier?
+              </div>
+              <div class="idiom-meaning">
+                If I had known …, I would have … · I could have …
+              </div>
+            </div>
+            <div class="idiom-card">
+              <div class="idiom-term">
+                Think of someone who helped you this year. What would have happened if they hadn't?
+              </div>
+              <div class="idiom-meaning">
+                If … hadn't …, I wouldn't have … · I would never have …
+              </div>
+            </div>
+            <div class="idiom-card">
+              <div class="idiom-term">
+                What's one thing you wish you had done last weekend? And one thing you wish you hadn't bought or eaten this month?
+              </div>
+              <div class="idiom-meaning">
+                I wish I had … · I wish I hadn't …
+              </div>
+            </div>
+            <div class="idiom-card">
+              <div class="idiom-term">
+                Tell me about a plan that went wrong. What one thing would have saved it? Say it twice: once with if at the start, once with if in the middle.
+              </div>
+              <div class="idiom-meaning">
+                If … had …, … would have … · … would have … if … had …
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="section-label">Five sentences — try them now</div>
+          <p class="panel-note" style="margin-bottom: 16px">
+            These are yours to read out loud. They get harder as they go down,
+            and each one is a piece of the next stage.
+          </p>
+          <div class="ladder">
+            <div class="ladder-step">
+              <div class="ladder-num">1</div>
+              <div class="ladder-body">
+                <div class="ladder-say">"Everything has gone up this year."</div>
+                <div class="ladder-note">go up</div>
+              </div>
+            </div>
+            <div class="ladder-step">
+              <div class="ladder-num">2</div>
+              <div class="ladder-body">
+                <div class="ladder-say">"Sales dropped by ten percent, but things are looking up now."</div>
+                <div class="ladder-note">drop by … · be looking up</div>
+              </div>
+            </div>
+            <div class="ladder-step">
+              <div class="ladder-num">3</div>
+              <div class="ladder-body">
+                <div class="ladder-say">"I've made a lot of progress, so I'm going to take a break."</div>
+                <div class="ladder-note">make progress · take a break</div>
+              </div>
+            </div>
+            <div class="ladder-step">
+              <div class="ladder-num">4</div>
+              <div class="ladder-body">
+                <div class="ladder-say">"I've cut down on coffee, and I've taken up running."</div>
+                <div class="ladder-note">cut down on · take up</div>
+              </div>
+            </div>
+            <div class="ladder-step">
+              <div class="ladder-num">5</div>
+              <div class="ladder-body">
+                <div class="ladder-say">"They raised the rent again, so we put off the trip and ended up staying home."</div>
+                <div class="ladder-note">raise · put off · end up …ing</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="section-label">How are things going?</div>
+          <p class="panel-note" style="margin-bottom: 16px">
+            The conversation this whole lesson is for, and you have it for real
+            — nothing here is for repeating. I ask you from the first row. You
+            answer by finishing one of the second row with something true, and
+            keep it going with the third.
+          </p>
+          <div class="chip-group">
+            <div class="chip-group-label">1 · I ask you</div>
+            <div class="vocab-chips">
+              <span class="chip">How are things at work?</span>
+              <span class="chip">Is life getting easier or harder?</span>
+              <span class="chip">Any new habits this year?</span>
+            </div>
+          </div>
+          <div class="chip-group">
+            <div class="chip-group-label">2 · You answer — finish one with something true</div>
+            <div class="vocab-chips">
+              <span class="chip">Things are looking up — …</span>
+              <span class="chip">… has gotten worse, because …</span>
+              <span class="chip">I've made some progress with …</span>
+              <span class="chip">I've been trying to cut down on …</span>
+            </div>
+          </div>
+          <div class="chip-group">
+            <div class="chip-group-label">3 · You keep it going</div>
+            <div class="vocab-chips">
+              <span class="chip">How about you?</span>
+              <span class="chip">Is it the same for you?</span>
+              <span class="chip">Do you think it'll get better?</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============================================================
+             STAGE 1: THE CHANGE TOOLKIT
+             ============================================================ -->
+        <div class="stage" id="stage-1">
+          <div class="stage-eyebrow">Stage 02 of 04</div>
+          <div class="stage-title">Your <em>change toolkit</em></div>
+          <div class="stage-sub">
+            Three blocks: up and down, words that go together, and changing
+            your habits.
+          </div>
+
+          <!-- BLOCK 1 -->
+          <div class="section-label" style="margin-top: 0">
+            1 · Prices have gone up — better, worse, more, less
+          </div>
+          <p class="panel-note" style="margin-bottom: 16px">
+            The words for a change you can see. Use <em>have</em> + third form when
+            the change matters now, and the past when you say when it happened:
+            <em>Prices have gone up. They went up in March.</em> To say how
+            big the change is, use <strong>by</strong>; for the start and the
+            end, use <em>from</em> and <em>to</em>. Listen and repeat only: <em>rise</em>
+            sounds like <em>eyes</em>, and its past is <em>rose</em>.
+          </p>
+          <table class="vocab-table">
+            <thead>
+              <tr>
+                <th>What you're saying</th>
+                <th>The words</th>
+                <th>Say it out loud</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>more, higher</td>
+                <td>go up · rise</td>
+                <td>
+                  <em>Prices have gone up again. The rent went up by ten percent. The temperature rises in the afternoon.</em>
+                </td>
+              </tr>
+              <tr>
+                <td>less, lower</td>
+                <td>go down · drop</td>
+                <td>
+                  <em>Gas has gone down a little. Sales dropped in June, and then they dropped again in July.</em>
+                </td>
+              </tr>
+              <tr>
+                <td>better</td>
+                <td>get better · improve · be looking up</td>
+                <td>
+                  <em>My English is getting better. The service has improved a lot. Things are looking up.</em>
+                </td>
+              </tr>
+              <tr>
+                <td>worse</td>
+                <td>get worse</td>
+                <td>
+                  <em>The traffic has gotten worse. If it gets any worse, I'll take the subway.</em>
+                </td>
+              </tr>
+              <tr>
+                <td>bigger</td>
+                <td>grow</td>
+                <td>
+                  <em>The company is growing fast. Our team has grown from five people to twelve.</em>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="fix-grid">
+            <div class="fix-card">
+              <div class="fix-bad">Prices went up in 10%.</div>
+              <div class="fix-good">Prices went up by 10%.</div>
+              <div class="fix-note">
+                The size of the change takes <em>by</em>.
+              </div>
+            </div>
+            <div class="fix-card">
+              <div class="fix-bad">The company grew up a lot.</div>
+              <div class="fix-good">The company grew a lot.</div>
+              <div class="fix-note">
+                Only people <em>grow up</em>: <em>I grew up in a small town.</em>
+              </div>
+            </div>
+          </div>
+
+          <!-- BLOCK 2 -->
+          <div class="section-label">
+            2 · Make progress, take a break — words that go together
+          </div>
+          <p class="panel-note" style="margin-bottom: 16px">
+            There's no rule that tells you which verb to use, so learn the two
+            words as one piece: not <em>progress</em>, but
+            <em>make progress</em>. One help: <em>make</em> is often for a
+            result, and <em>do</em> is often for work or an activity.
+          </p>
+          <table class="vocab-table">
+            <thead>
+              <tr>
+                <th>What you're saying</th>
+                <th>The words</th>
+                <th>Say it out loud</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>moving forward</td>
+                <td>make progress · make an effort</td>
+                <td>
+                  <em>I've made a lot of progress this year. I'm making an effort to speak more.</em>
+                </td>
+              </tr>
+              <tr>
+                <td>something changes</td>
+                <td>make a change · make a difference</td>
+                <td>
+                  <em>We made a few changes at home. Sleeping more has made a big difference.</em>
+                </td>
+              </tr>
+              <tr>
+                <td>rest</td>
+                <td>take a break · take it easy</td>
+                <td>
+                  <em>Let's take a break. I'm going to take it easy this weekend.</em>
+                </td>
+              </tr>
+              <tr>
+                <td>your job to look after</td>
+                <td>take care of</td>
+                <td>
+                  <em>I'll take care of the tickets. Who's taking care of the kids?</em>
+                </td>
+              </tr>
+              <tr>
+                <td>work and effort</td>
+                <td>do your best · do some exercise · do someone a favor</td>
+                <td>
+                  <em>I did my best. I need to do more exercise. Could you do me a favor?</em>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="fix-grid">
+            <div class="fix-card">
+              <div class="fix-bad">We realized a big project this year.</div>
+              <div class="fix-good">We finished a big project this year.</div>
+              <div class="fix-note">
+                <em>realize</em> means you suddenly understand: <em>I realized I was late.</em>
+              </div>
+            </div>
+            <div class="fix-card">
+              <div class="fix-bad">I need to make more exercise.</div>
+              <div class="fix-good">I need to do more exercise.</div>
+              <div class="fix-note">
+                Or use it as a verb: <em>I need to exercise more.</em>
+              </div>
+            </div>
+          </div>
+
+          <!-- BLOCK 3 -->
+          <div class="section-label">
+            3 · Give up, take up, end up — changing your habits
+          </div>
+          <p class="panel-note" style="margin-bottom: 16px">
+            Two or three small words with one new meaning. If a second verb comes
+            after them, it's always <strong>-ing</strong>: <em>give up
+            smoking</em>, <em>end up staying</em>. With <em>give up</em>,
+            <em>take up</em> and <em>put off</em>, the word <em>it</em> goes in
+            the middle, like <em>pick it up</em>: <em>give it up</em>,
+            <em>put it off</em>. But <em>cut down on it</em> stays together.
+          </p>
+          <table class="vocab-table">
+            <thead>
+              <tr>
+                <th>What you're saying</th>
+                <th>The words</th>
+                <th>Say it out loud</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>stop a habit, or stop trying</td>
+                <td>give up</td>
+                <td>
+                  <em>My father gave up smoking. It's hard, but don't give up!</em>
+                </td>
+              </tr>
+              <tr>
+                <td>start a new hobby or sport</td>
+                <td>take up</td>
+                <td>
+                  <em>I took up running in March. She's thinking about taking up yoga.</em>
+                </td>
+              </tr>
+              <tr>
+                <td>have less, do less</td>
+                <td>cut down on</td>
+                <td>
+                  <em>I'm cutting down on sugar. We need to cut down on meetings.</em>
+                </td>
+              </tr>
+              <tr>
+                <td>do it later</td>
+                <td>put off</td>
+                <td>
+                  <em>I keep putting off the dentist. I've put it off three times.</em>
+                </td>
+              </tr>
+              <tr>
+                <td>not the plan, but that's what happened</td>
+                <td>end up</td>
+                <td>
+                  <em>We got lost and ended up in another town. I ended up buying two.</em>
+                </td>
+              </tr>
+              <tr>
+                <td>start again after a stop</td>
+                <td>get back into</td>
+                <td>
+                  <em>I want to get back into reading. I've gotten back into playing soccer.</em>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="fix-grid">
+            <div class="fix-card">
+              <div class="fix-bad">I gave up to learn the guitar.</div>
+              <div class="fix-good">I gave up learning the guitar.</div>
+              <div class="fix-note">
+                The second verb takes <em>-ing</em>.
+              </div>
+            </div>
+            <div class="fix-card">
+              <div class="fix-bad">We ended up to stay home.</div>
+              <div class="fix-good">We ended up staying home.</div>
+              <div class="fix-note">
+                The same rule: <em>end up</em> + <em>-ing</em>.
+              </div>
+            </div>
+            <div class="fix-card">
+              <div class="fix-bad">The meeting? They put off it.</div>
+              <div class="fix-good">The meeting? They put it off.</div>
+              <div class="fix-note">
+                <em>it</em> goes in the middle.
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="rule-box">
+            <div class="rule-badge">Language Tip</div>
+            <div class="rule-title">They raised the price vs. The price went up</div>
+            <div class="rule-lead">
+              Both are about <em>more</em>, but they answer different questions.
+              <em>raise</em> needs someone who does it and a thing they do it
+              to. <em>go up</em> and <em>rise</em> need only the thing: it
+              moves, and nobody is in the sentence.
+            </div>
+
+            <div class="rule-split">
+              <div class="rule-card">
+                <div class="rule-card-head">Someone does it</div>
+                <div class="rule-formula">someone + <span>raise</span> + something</div>
+                <ul>
+                  <li>The landlord raised the rent.</li>
+                  <li>My boss raised my salary.</li>
+                  <li>They're going to raise taxes.</li>
+                </ul>
+              </div>
+              <div class="rule-card">
+                <div class="rule-card-head">It happens</div>
+                <div class="rule-formula">something + <span>go up · rise</span></div>
+                <ul>
+                  <li>The rent went up.</li>
+                  <li>My salary has gone up.</li>
+                  <li>Taxes are going to rise.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="rule-trap">
+              <div class="rule-trap-label">The trap</div>
+              <p>
+                ✗ <em>"Prices raised again."</em>
+                &nbsp;→&nbsp; ✓ <em>"Prices went up again."</em>
+              </p>
+              <p>
+                <strong>Raised what?</strong> If you can't answer that, you need
+                <em>went up</em>. The forms are different too:
+                <em>raise, raised, raised</em>, but <em>rise, rose, risen</em>.
+                When you talk, <em>go up</em> is the easy choice;
+                <em>rise</em> is more for the news. And more money from your
+                boss is <em>a raise</em>: <em>I got a raise.</em>
+              </p>
+            </div>
+
+            <div class="rule-say">
+              <div class="rule-say-label">
+                Both sides — say all four out loud
+              </div>
+              <ol>
+                <li>The store raised its prices last week.</li>
+                <li>Prices went up last week.</li>
+                <li>If they raise the rent, we'll move.</li>
+                <li>If the rent goes up, we'll move.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============================================================
+             STAGE 2: WHAT'S CHANGING?
+             ============================================================ -->
+        <div class="stage" id="stage-2">
+          <div class="stage-eyebrow">Stage 03 of 04</div>
+          <div class="stage-title">What's <em>changing?</em></div>
+          <div class="stage-sub">
+            Answer the question, then ask the same question back.
+          </div>
+
+          <div class="negotiation-layout">
+            <div class="negotiation-main">
+              <div class="section-label" style="margin-top: 0">
+                Draw a question
+              </div>
+              <div class="prompt-deck">
+                <div class="prompt-card">
+                  <div class="prompt-text empty" id="prompt-text">
+                    Nothing drawn yet. Take the button, and take whatever comes
+                    out.
+                  </div>
+                </div>
+                <div class="deck-controls">
+                  <button class="btn primary" onclick="drawQuestion()">
+                    Draw a question
+                  </button>
+                  <button class="btn" onclick="resetDeck()">Reshuffle</button>
+                  <span class="deck-count" id="deck-count"></span>
+                </div>
+              </div>
+              <p class="panel-note" style="margin-bottom: 30px">
+                Both halves of the card, in full sentences. Then ask it back.
+              </p>
+
+              <div class="section-label">Change the sentence</div>
+              <div class="drill-panel">
+                <div class="trans-task">
+                  <span class="trans-task-label">Change it how?</span>
+                  <span class="trans-task-value waiting" id="trans-task"
+                    >press Next sentence</span
+                  >
+                </div>
+                <div class="drill-line empty" id="trans-line">
+                  Press Next sentence. Say the new one out loud before you check
+                  it.
+                </div>
+                <div class="drill-controls">
+                  <button class="btn primary" onclick="drawTransform()">
+                    Next sentence
+                  </button>
+                  <button class="btn" onclick="revealTransform()">
+                    Show the answer
+                  </button>
+                  <button class="btn" onclick="resetTransform()">
+                    Reshuffle
+                  </button>
+                  <span class="spacer"></span>
+                  <span class="drill-status" id="trans-status"></span>
+                </div>
+              </div>
+              <p class="panel-note">
+                Say the new sentence out loud before you check it. Some cards
+                have more than one right answer — the one shown is only one of
+                them. In <em>Raise or go up?</em>, look for who does it: if
+                there's nobody, it's <em>go up</em>.
+              </p>
+
+              <div class="divider"></div>
+
+              <div class="section-label">Your 2026, and what changes in 2027</div>
+              <div class="scenario-intro">
+                <div class="intro-label">You talk, I ask</div>
+                <p>
+                  The year is almost over. Tell me what went up, what went down,
+                  and what you're going to do about it. I'll ask questions as
+                  you go.
+                </p>
+              </div>
+              <div class="reflection-grid">
+                <div class="reflection-row">
+                  <div class="reflection-label">1 · Ups and downs</div>
+                  <div class="reflection-content">
+                    What got better for you this year, and what got worse? What went up or down — at work, at home, in your city?
+                  </div>
+                </div>
+                <div class="reflection-row">
+                  <div class="reflection-label">2 · Progress</div>
+                  <div class="reflection-content">
+                    Where did you make the most progress? What made the difference?
+                  </div>
+                </div>
+                <div class="reflection-row">
+                  <div class="reflection-label">3 · Not the plan</div>
+                  <div class="reflection-content">
+                    What did you plan for 2026 and put off, or give up? What did you end up doing instead?
+                  </div>
+                </div>
+                <div class="reflection-row">
+                  <div class="reflection-label">4 · Next year</div>
+                  <div class="reflection-content">
+                    What are you going to take up, get back into, or cut down on in 2027? How will you make sure you don't give up in February?
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="language-sidebar">
+              <div class="section-label">Keep these in view</div>
+              <div class="chip-group">
+                <div class="chip-group-label">Up and down</div>
+                <div class="vocab-chips">
+                  <span class="chip">… has gone up · gone down</span>
+                  <span class="chip">… has gotten better · worse</span>
+                  <span class="chip">by ten percent</span>
+                  <span class="chip">Things are looking up.</span>
+                </div>
+              </div>
+              <div class="chip-group">
+                <div class="chip-group-label">Together</div>
+                <div class="vocab-chips">
+                  <span class="chip">make progress</span>
+                  <span class="chip">make a difference</span>
+                  <span class="chip">take a break</span>
+                  <span class="chip">do my best</span>
+                </div>
+              </div>
+              <div class="chip-group">
+                <div class="chip-group-label">Habits</div>
+                <div class="vocab-chips">
+                  <span class="chip">give up …ing</span>
+                  <span class="chip">take up …</span>
+                  <span class="chip">cut down on …</span>
+                  <span class="chip">put off …</span>
+                  <span class="chip">end up …ing</span>
+                  <span class="chip">get back into …</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============================================================
+             STAGE 3: WRAP-UP
+             ============================================================ -->
+        <div class="stage" id="stage-3">
+          <div class="stage-eyebrow">Stage 04 of 04</div>
+          <div class="stage-title">Wrap-up: <em>nothing on the screen</em></div>
+          <div class="stage-sub">Close the page for these.</div>
+
+          <div class="section-label" style="margin-top: 0">Close the page</div>
+
+          <ul class="q-list">
+            <li>
+              From memory: one thing that has gone up and one that has gotten
+              better, one thing you've made progress with, one thing you'll cut
+              down on and one you'll take up — and the difference between
+              <em>raise</em> and <em>go up</em>.
+            </li>
+          </ul>
+
+          <div class="apply-box">
+            <div class="apply-label">Before next class</div>
+            <div class="apply-lead">One page on phrasal verbs.</div>
+            <p class="apply-text">
+              British Council LearnEnglish, Phrasal verbs — B1–B2. Do Grammar
+              test 1, read the explanation, and look for where <em>it</em> goes
+              with each verb. Then do Grammar test 2, and write four true
+              sentences about your plans for 2027: one with <em>take up</em>,
+              one with <em>cut down on</em>, one with <em>put off</em> and one
+              with <em>get rid of</em>, a new one from the page. Bring them to
+              class.
+            </p>
+            <a
+              class="apply-link"
+              href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs"
+              target="_blank"
+              rel="noopener"
+              >Practice — Phrasal verbs</a
+            >
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div class="nav-bar">
+      <button class="btn" id="btn-prev" onclick="prev()" disabled>
+        Previous
+      </button>
+      <span class="step-counter" id="step-counter">Step 1 of 4</span>
+      <button class="btn primary" id="btn-next" onclick="next()">Next</button>
+    </div>
+
+    <script>
+      /* ---------------- NAVIGATION ---------------- */
+      let current = 0;
+      const total = 4;
+      const done = [false, false, false, false];
+
+      function goTo(idx) {
+        if (idx < 0 || idx >= total) return;
+        if (idx > current) done[current] = true;
+        document
+          .querySelectorAll(".stage")
+          .forEach((el, i) => el.classList.toggle("active", i === idx));
+        document.querySelectorAll(".nav-item").forEach((el, i) => {
+          el.classList.toggle("active", i === idx);
+          el.classList.toggle("done", done[i] && i !== idx);
+        });
+        current = idx;
+        document.getElementById("btn-prev").disabled = current === 0;
+        document.getElementById("btn-next").disabled = current === total - 1;
+        document.getElementById("btn-next").textContent =
+          current === total - 2 ? "Last stage" : "Next";
+        document.getElementById("step-counter").textContent =
+          "Step " + (current + 1) + " of " + total;
+        document.getElementById("progress-fill").style.width =
+          (current / (total - 1)) * 100 + "%";
+        document
+          .querySelector(".content")
+          .scrollTo({ top: 0, behavior: "smooth" });
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      function next() {
+        goTo(current + 1);
+      }
+      function prev() {
+        goTo(current - 1);
+      }
+
+      function shuffle(arr) {
+        const out = arr.slice();
+        for (let i = out.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [out[i], out[j]] = [out[j], out[i]];
+        }
+        return out;
+      }
+
+      /* ---------------- QUESTION DECK ---------------- */
+      /* None asks for the whole year or next year's plans — that's the talk. */
+      const QUESTIONS = [
+        "Which bill at home goes up in the summer? What do you do about it?",
+        "If your rent or your taxes went up by twenty percent, what would you cut down on first? What would you never cut down on?",
+        "Is the traffic in your city getting better or worse? What would make a difference?",
+        "What's one thing that has improved in your neighborhood? And one thing that has gotten worse?",
+        "What's something that goes down in price if you wait? Do you wait, or do you buy it right away?",
+        "Has your city grown since you were a child? Is that good or bad?",
+        "If you got a raise tomorrow, what would you do with the money? What would stay the same?",
+        "If you were the boss, would you raise salaries or give people more days off? Why?",
+        "What have you made the most progress with in English? And what's still hard?",
+        "When do you take a break during the day? What do you do?",
+        "Who has made a big difference in your life? What did they do?",
+        "How much exercise do you do in a normal week? Has that gone up or down?",
+        "Who takes care of your work when you're on vacation? Do you still check your messages?",
+        "What's the last favor you did for someone? Did they ask, or did you offer?",
+        "When did you do your best and it still wasn't enough? What did you do next?",
+        "What's something you've tried to give up? How long did it last?",
+        "If you had an extra hour every day, what would you take up? What's stopping you now?",
+        "What do you always put off until the last minute? What happens in the end?",
+        "Have you ever gone out to buy one thing and ended up buying something else? What was it?",
+        "How did you end up living where you live now? Was it the plan?",
+        "What should most people cut down on? Is it easy for you?",
+        "Is there a sport or a hobby you'd like to get back into? Why did you stop?",
+        "How do you take it easy after a hard week? Do you ever end up working anyway?",
+        "Do you eat more in December? What do you cut down on in January?",
+      ];
+
+      let qDeck = shuffle(QUESTIONS);
+
+      function updateDeckCount() {
+        const el = document.getElementById("deck-count");
+        el.textContent =
+          qDeck.length === 0
+            ? "deck finished — reshuffle to go again"
+            : qDeck.length + " left in the deck";
+      }
+
+      function drawQuestion() {
+        const textEl = document.getElementById("prompt-text");
+        if (qDeck.length === 0) {
+          textEl.classList.add("empty");
+          textEl.textContent =
+            "That's the whole deck. Reshuffle to start it again.";
+          updateDeckCount();
+          return;
+        }
+        textEl.classList.remove("empty");
+        textEl.textContent = qDeck.pop();
+        updateDeckCount();
+      }
+
+      function resetDeck() {
+        qDeck = shuffle(QUESTIONS);
+        const textEl = document.getElementById("prompt-text");
+        textEl.classList.add("empty");
+        textEl.textContent =
+          "Nothing drawn yet. Take the button, and take whatever comes out.";
+        updateDeckCount();
+      }
+
+      /* ---------------- CHANGE THE SENTENCE ---------------- */
+      /* Six of each job, hand-written and checked. */
+      const C = "Say what has changed — in one sentence";
+      const M = "Fill the gap — make, take or do";
+      const H = "Say it with the words in brackets";
+      const R = "Raise or go up? — put the verb in the right form";
+      const TRANSFORM = [
+        { task: C, given: "The rent was 2,000. Now it's 2,200.", answer: "The rent has gone up by ten percent." },
+        { task: C, given: "Gas was expensive last month. It's cheaper now.", answer: "Gas has gone down." },
+        { task: C, given: "My English was OK in September. It's good now.", answer: "My English has gotten better." },
+        { task: C, given: "The traffic was bad last year. Now it's terrible.", answer: "The traffic has gotten worse." },
+        { task: C, given: "There were ten people on the team. Now there are fifteen.", answer: "The team has grown from ten people to fifteen." },
+        { task: C, given: "The food here used to be bad. It's much better now.", answer: "The food here has improved a lot." },
+
+        { task: M, given: "I'm tired. Let's ___ a break.", answer: "I'm tired. Let's take a break." },
+        { task: M, given: "She ___ a lot of progress last year.", answer: "She made a lot of progress last year." },
+        { task: M, given: "Could you ___ me a favor?", answer: "Could you do me a favor?" },
+        { task: M, given: "Your help ___ a big difference yesterday.", answer: "Your help made a big difference yesterday." },
+        { task: M, given: "I ___ my best, but we lost the game.", answer: "I did my best, but we lost the game." },
+        { task: M, given: "Who's going to ___ care of the dog?", answer: "Who's going to take care of the dog?" },
+
+        { task: H, given: "I don't drink as much coffee now. (cut down on)", answer: "I've cut down on coffee." },
+        { task: H, given: "He stopped smoking in May. (give up)", answer: "He gave up smoking in May." },
+        { task: H, given: "She started swimming this year. (take up)", answer: "She took up swimming this year." },
+        { task: H, given: "We wanted to go out, but in the end we stayed home. (end up)", answer: "We wanted to go out, but we ended up staying home." },
+        { task: H, given: "The meeting was today. They moved it to next month. (put off)", answer: "They put off the meeting until next month." },
+        { task: H, given: "I stopped reading for a year. Now I read every night again. (get back into)", answer: "I've gotten back into reading." },
+
+        { task: R, given: "The landlord ___ the rent last month.", answer: "The landlord raised the rent last month." },
+        { task: R, given: "The rent ___ last month.", answer: "The rent went up last month." },
+        { task: R, given: "My boss ___ my salary in January.", answer: "My boss raised my salary in January." },
+        { task: R, given: "My salary ___ in January.", answer: "My salary went up in January." },
+        { task: R, given: "That store always ___ its prices in December.", answer: "That store always raises its prices in December." },
+        { task: R, given: "Prices always ___ in December.", answer: "Prices always go up in December." },
+      ];
+
+      let tDeck = [];
+      let tCurrent = null;
+
+      function updateTransformStatus() {
+        document.getElementById("trans-status").innerHTML =
+          tDeck.length === 0
+            ? "deck finished — <strong>reshuffle to go again</strong>"
+            : "<strong>" + tDeck.length + "</strong> left in the deck";
+      }
+
+      function drawTransform() {
+        const line = document.getElementById("trans-line");
+        const task = document.getElementById("trans-task");
+        if (tDeck.length === 0) {
+          line.classList.add("empty");
+          line.textContent =
+            "That is the whole deck. Reshuffle to start it again.";
+          task.classList.add("waiting");
+          task.textContent = "press Reshuffle";
+          tCurrent = null;
+          updateTransformStatus();
+          return;
+        }
+        tCurrent = tDeck.pop();
+        line.classList.remove("empty");
+        task.classList.remove("waiting");
+        task.textContent = tCurrent.task;
+        line.textContent = tCurrent.given;
+        updateTransformStatus();
+      }
+
+      function revealTransform() {
+        if (!tCurrent) return;
+        document.getElementById("trans-line").textContent =
+          tCurrent.given + "  →  " + tCurrent.answer;
+      }
+
+      function resetTransform() {
+        tDeck = shuffle(TRANSFORM);
+        tCurrent = null;
+        const line = document.getElementById("trans-line");
+        line.classList.add("empty");
+        line.textContent =
+          "Press Next sentence. Say the new one out loud before you check it.";
+        const task = document.getElementById("trans-task");
+        task.classList.add("waiting");
+        task.textContent = "press Next sentence";
+        updateTransformStatus();
+      }
+
+      /* ---------------- INIT ---------------- */
+      resetTransform();
+      updateDeckCount();
+      goTo(0);
+    </script>
+  </body>
+</html>

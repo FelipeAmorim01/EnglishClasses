@@ -1518,6 +1518,51 @@ browser on 10 December.
 
 ---
 
+## Lesson 18 — Things Are Looking Up
+`lesson_plan_18.html` · 22 December 2026 (a Tuesday — built the same day)
+
+Stages: Warm-up → The Change Toolkit → What's Changing? → Wrap-up
+
+Topic picked by Felipe from three (reported speech, the one recommended · this ·
+relative clauses). **The first vocabulary page on this track**, built from
+lesson 9's cut block 3. Shape and Language Tip approved with the topic. No
+record yet of how lesson 17 went.
+
+**Warm-up:** review of lesson 17 — found out too late · someone who helped ·
+two wishes · a plan that went wrong, said both ways round (the Tip). Ladder
+fifth rung: *They raised the rent again, so we put off the trip and ended up
+staying home.* Then *How are things going?*
+
+**Toolkit**, three blocks:
+
+1. **Prices have gone up** — go up · rise / go down · drop / get better ·
+   improve · be looking up / get worse / grow; *by ten percent*, *from … to*.
+   Fix cards: *went up in 10%* → *by* · *The company grew up* → *grew*.
+2. **Make progress, take a break** — make progress · an effort · a change · a
+   difference / take a break · take it easy · take care of / do your best ·
+   exercise · someone a favor. Fix cards: *realized a project* → *finished*
+   (the last of lesson 1's nine false friends) · *make exercise* → *do*.
+3. **Give up, take up, end up** — give up / take up / cut down on / put off /
+   end up / get back into, + *-ing* (lesson 14), *it* in the middle (lesson 6).
+   Fix cards: *gave up to learn* · *ended up to stay* · *put off it*.
+
+**Language Tip:** *They raised the price vs. The price went up.* Trap: *Prices
+raised again* → *Prices went up again*. The prose adds *a raise*.
+
+**Activity:** 24-question deck; **Change the sentence**, 24 cards, six each of
+*Say what has changed* · *Fill the gap — make, take or do* · *Say it with the
+words in brackets* · *Raise or go up?* Then **Your 2026, and what changes in
+2027** — ups and downs · progress · not the plan · next year.
+
+**Homework:** British Council LearnEnglish, B1–B2 — *Phrasal verbs*
+(`/free-resources/grammar/b1-b2/phrasal-verbs`), tests 1 and 2, four true
+sentences about 2027. Verified in a browser on 22 December.
+
+**Next class:** none named. Reported speech and relative clauses were the two
+not picked.
+
+---
+
 ## Carried over
 
 From **lesson 0**: block 6 (Yesterday) only. Blocks 1–5 were all reached, which
@@ -1587,6 +1632,9 @@ blocks were reached.
 From **lesson 16**: not yet recorded. Lesson 17 was built assuming all three
 blocks were reached.
 
+From **lesson 17**: not yet recorded. Lesson 18 was built assuming all three
+blocks were reached.
+
 ---
 
 ## Not yet covered
@@ -1608,16 +1656,12 @@ present perfect, comparing, and eating out and shopping are done:
   called it too generic.
 - **Telling the time** — left off lesson 6 as below the pitch. The
   *thirteen / thirty* contrast and spelling out loud went into its block 1.
-- **Vocabulary in its own right** — now that the level is known, a page built
-  around collocations and phrasal verbs rather than a structure is viable in a
-  way it was not before. **One of the nine false-friend fix cards cut from
-  lesson 1 is still unused**: *realized a project* → *finished a project*. It
-  went into lesson 9's block 3, which was cut before class. That block — *go
-  up / get worse / grow / improve / get used to*, with *The prices raised* →
-  *have gone up* — is ready-made material for this page. (*very funny* → *really fun* went into lesson 3's block 4; *stayed in home*
-  and *went in the cinema* went into lesson 4's block 4; *did a mistake*,
-  *made a course* and *assisted* went into lesson 7's block 4 as fix cards,
-  and *lost the bus* and *passed time* went in as the table rows *miss the
-  bus* and *spend the weekend*.) The rest of lesson 2's block 7 — *make /
-  take / changing a plan* — is still untaught (*looking forward to* went into
-  lesson 14's block 2).
+- **Reported speech** — *She said she'd call*, *He asked me where I lived*,
+  *promised to / offered to*. Recommended for lesson 18, not picked; the biggest
+  grammar gap left (lesson 6 block 3 only touched it).
+- **Relative clauses** — *the guy who fixed my car*, *the place where …*, and
+  explaining a word you don't know. Also offered for lesson 18.
+- ~~Vocabulary in its own right~~ — first page done in lesson 18 (change words,
+  make / take / do, phrasal verbs for habits). All nine of lesson 1's false
+  friends are now used. From lesson 2's block 7, *changing a plan* is still
+  untaught apart from *put off*.

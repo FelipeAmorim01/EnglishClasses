@@ -140,4 +140,10 @@ window.LESSONS_BY_STUDENT.Peterson = [
     date: "17 December 2026",
     desc: "The third conditional: a quick review of last class, if I had known I would have, if I hadn't missed the bus, I wish I had and I wish I hadn't, and no would after if.",
   },
+  {
+    file: "lesson_plan_18.html",
+    title: "Things Are Looking Up",
+    date: "22 December 2026",
+    desc: "Words for change: a quick review of last class, go up, drop and get worse, make progress and take a break, give up, cut down on and end up, and raise vs. go up.",
+  },
 ];
