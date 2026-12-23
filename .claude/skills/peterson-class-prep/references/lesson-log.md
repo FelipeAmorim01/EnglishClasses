@@ -1519,7 +1519,12 @@ browser on 10 December.
 ---
 
 ## Lesson 18 — Things Are Looking Up
-`lesson_plan_18.html` · 22 December 2026 (a Tuesday — built the same day)
+`lesson_plan_18.html` · **not taught yet, no date** — built for 22 December
+2026; he canceled, so Felipe is keeping it for the next class. It was taken off
+`lessons.js`: add the entry back (title above, new date) when the class is set.
+If that is in January, first update the lines that assume December 2026: the
+talk's intro (*The year is almost over*) and the *this year* / *2027* wording in
+the review, the decks, the talk and the homework.
 
 Stages: Warm-up → The Change Toolkit → What's Changing? → Wrap-up
 
